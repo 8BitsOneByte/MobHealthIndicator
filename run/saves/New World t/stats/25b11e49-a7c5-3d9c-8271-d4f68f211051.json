@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 514,
+      "minecraft:walk_one_cm": 139,
+      "minecraft:total_world_time": 514,
+      "minecraft:play_time": 514,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 514
+    },
+    "minecraft:used": {
+      "minecraft:rabbit_spawn_egg": 8,
+      "minecraft:camel_spawn_egg": 2
+    }
+  },
+  "DataVersion": 4671
+}

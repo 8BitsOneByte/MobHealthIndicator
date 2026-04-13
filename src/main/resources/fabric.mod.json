@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "mobhealthindicator",
+  "version": "${version}",
+  "name": "MobHealthIndicator",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mobhealthindicator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.exmple.mobhealthindicator.client.MobhealthindicatorDataGenerator"
+    ],
+    "client": [
+      "org.exmple.mobhealthindicator.client.MobhealthindicatorClient"
+    ],
+    "main": [
+      "org.exmple.mobhealthindicator.Mobhealthindicator"
+    ]
+  },
+  "mixins": [
+    "mobhealthindicator.mixins.json",
+    {
+      "config": "mobhealthindicator.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

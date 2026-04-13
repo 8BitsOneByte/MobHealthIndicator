@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 3404,
+      "minecraft:time_since_rest": 2638,
+      "minecraft:walk_one_cm": 1651,
+      "minecraft:total_world_time": 2638,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 7656,
+      "minecraft:crouch_one_cm": 38,
+      "minecraft:sneak_time": 15,
+      "minecraft:play_time": 2638,
+      "minecraft:damage_dealt": 170,
+      "minecraft:jump": 5,
+      "minecraft:time_since_death": 2638
+    },
+    "minecraft:used": {
+      "minecraft:camel_spawn_egg": 1
+    }
+  },
+  "DataVersion": 4671
+}
